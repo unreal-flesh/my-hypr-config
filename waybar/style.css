@@ -1,0 +1,95 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "SF Pro Display", "JetBrainsMono Nerd Font Propo";
+    font-size: 15px;
+    
+    /*Al parecer estos tres son los mas importantes */
+
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    min-width: 30px;
+
+    /*Al parecer estos tres son los mas importantes */
+}
+
+/* * {
+    all: unset;
+}*/
+
+window#waybar {
+    background-color: transparent;
+    border-radius: 99px;
+    color: white;
+}
+
+
+.modules-center {
+    background-color: #121212;
+    border-radius: 99px;
+}
+
+
+tooltip {
+    background-color: #121212;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+   border-radius: 12px; 
+}
+
+#workspaces {
+    background-color: #121212;
+    border-radius: 99px;
+    padding: 4px 2px;
+}
+
+#workspaces button {
+    /*transition: all 200ms ease-in-out;*/
+    padding: 0 7px;
+    background: transparent;
+    color: white;
+    border-radius: 99px;
+    background-color: #121212;
+}
+
+#workspaces button.active {
+    transition: all 200ms ease-in-out;
+    min-width: 15px;
+}
+
+#clock {
+    color: #ffffff;
+    padding: 0px;
+    font-weight: 500;
+    
+}
+
+#battery {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+
+#battery.warning:not(.charging) {
+    background: transparent;
+    color: yellow;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#tray {
+    border-radius: 99px;
+    padding: 0 4px;
+    margin: 0 2px;
+    border-bottom: 4px;
+    border-top: 4px;
+}
+
+#memory { 
+    padding: 0 17px;
+}
